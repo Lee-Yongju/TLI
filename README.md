@@ -1,2 +1,2 @@
-# TLI
+# TIL
 Today I Learned
